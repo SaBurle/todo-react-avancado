@@ -1,5 +1,10 @@
 # todo-react-avancado
 
+<p align="center">
+  <img height="420" alt="Lista de tarefas no desktop" src="https://github.com/user-attachments/assets/aad154ea-2a10-44c6-a6c3-2569e8b20f0f" />
+  <img height="420" alt="Lista de tarefas no celular" src="https://github.com/user-attachments/assets/9f4eac1d-acd0-4e84-b67d-1f1c6ea7aafc" />
+</p>
+
 To do List em React feita como exercício do módulo **React avançado** (EBAC, Front End).
 
 ## O que o app faz
